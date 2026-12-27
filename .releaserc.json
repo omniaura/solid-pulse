@@ -10,7 +10,8 @@
       "@semantic-release/npm",
       {
         "pkgRoot": "packages/solid-pulse",
-        "provenance": true
+        "npmPublish": false,
+        "tarballDir": "release"
       }
     ],
     [
