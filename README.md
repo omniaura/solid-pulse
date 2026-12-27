@@ -53,6 +53,6 @@ bun run typecheck
 bun run smoke       # example app: production build contains no devtools; dev server exposes /__pulse and /__sim
 ```
 
-Releases: conventional commits on `main` → semantic-release publishes `@omniaura/solid-pulse` to npm with OIDC provenance (no tokens). See `.releaserc.json`.
+Releases: conventional commits on `main` → semantic-release stages `@omniaura/solid-pulse` on npm with OIDC provenance (no tokens). A maintainer approves each version with 2FA before it goes live. See `.releaserc.json` and `.github/workflows/publish.yml`.
 
 MIT © omniaura
